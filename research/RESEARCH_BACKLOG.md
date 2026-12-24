@@ -1,6 +1,6 @@
 # Longer-term research potential
 
-These questions are deferred. Phase 0 covers source inventory only. A shared mathematical description alone cannot establish a physical mechanism.
+These questions are deferred. The [research plan](RESEARCH_PLAN.md) defines the current scope. A shared mathematical description alone cannot establish a physical mechanism.
 
 ## Open ideas
 
@@ -16,4 +16,4 @@ These questions are deferred. Phase 0 covers source inventory only. A shared mat
 
 ## Maintaining this backlog
 
-Use the next unused FUT number for each new question. Keep IDs stable. When a question advances, link its hypothesis and the decision that changed its status. When an idea is set aside, retain the reason and any contrary evidence.
+Use the next unused FUT number for each new question. Keep IDs stable. When a question advances, link its [hypothesis](HYPOTHESIS_REGISTER.md) and the [decision](DECISION_LOG.md) that changed its status. When an idea is set aside, retain the reason and any contrary evidence.
