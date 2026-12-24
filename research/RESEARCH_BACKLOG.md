@@ -20,3 +20,15 @@ Potentially reusable parts of FUT-008 include evidence classes, negative results
 ## Maintaining this backlog
 
 Use the next unused FUT number for each new question. Keep IDs stable. When a question advances, link its [hypothesis](HYPOTHESIS_REGISTER.md) and the [decision](DECISION_LOG.md) that changed its status. When an idea is set aside, retain the reason and any contrary evidence.
+
+## FUT-009 · Friday research updates on X
+
+**Deferred.** Could a reader follow the investigation from the project owner's X account, check the evidence and tell what remains uncertain?
+
+After the first reviewed Friday report, try drafting one short post or a thread in private. Start with a question a reader can understand. Describe one thing we checked, what we learned, what remains open and the next question. Link to a specific public revision of the supporting evidence. If the week only covered setup, say so or skip the post.
+
+- Attribute the authors’ claims. Distinguish a source inventory, a local test and an independently reproduced finding. Include negative results and corrections when relevant.
+- Review the exact text, links and any visuals for accuracy, privacy and redistribution rights. Keep unpublished drafts out of this public repository. Only the owner can authorize publication. A merged report or successful check grants no posting permission.
+- If published, record the public URL against the covered report and link any later correction. Track publication separately from weekly report coverage.
+
+Revisit after a reader can identify the evidence and its limits from a sample draft. Consider the format for the proposed research pack only after a trial.
