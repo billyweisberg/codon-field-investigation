@@ -30,3 +30,15 @@ Local comparison domain for [W-01](CLAIM_REGISTER.md) and [F-001](FINDINGS.md). 
 ## A-003 · R-006 · 2026-12-24
 
 Local alternative for [F-001](FINDINGS.md). Use real fixed coefficients and W4's phase convention on pp. 2–3 to compare the initial time derivative of the imaginary part at zero position (field units per time). A global sign reversal reverses that extremum while preserving the field magnitude. This [alternative objective](../investigations/R-006/independent-review.md#what-the-polynomial-can-measure) is illustrative. Its relevance to the authors' interference criterion is unresolved.
+
+## A-004 · R-007 · Fixed real vectors · 2026-12-24
+
+Local extension of A-001 and A-002 for [W-01 and W-03](CLAIM_REGISTER.md). Use four finite real amplitudes in common units and a dimensionless positive trial ratio. Keep each vector fixed within a comparison. Treat the sum in [W4](../references/SOURCE_MANIFEST.md) printed p. 3 (5) at zero position and time as a separate constraint. [Pass 1](../investigations/R-007/independent-review.md) counts roots before any restriction to real momenta or increasing frequencies. Supported conditionally for [F-002](FINDINGS.md). If the ratio is prescribed there is no variation. Complex weights would require simultaneous real and imaginary constraints.
+
+## A-005 · R-007 · Normalization · 2026-12-24
+
+Local tests of W-03 motivated by W4 printed pp. 2–4. Compare literal weights, positive rescaling and unit Euclidean norm in a common amplitude unit. Preserve the negative, negative, positive signs for indices 1–3 in the inverse test. The unit condition fails with both first negative amplitudes fixed as printed. Relaxing magnitudes restores every positive target. Its application to these four modes and any relation to a field norm are unresolved. Varying weights within a comparison invalidates the fixed-weight derivative in [F-002](FINDINGS.md).
+
+## A-006 · R-007 · Additive frequencies · 2026-12-24
+
+Local alternative motivated by [W-04 and K-01](CLAIM_REGISTER.md). Require three successive positive frequencies in geometric progression to obey an unweighted sum in the same units. To recover the printed relative amplitudes also identify the whole polynomial with the normalized frequency residual up to positive scale. [Pass 2](../investigations/R-007/reconciliation.md) shows what each premise buys. Sharing one root is weaker. Neither added premise is established for W4 by [F-002](FINDINGS.md).
