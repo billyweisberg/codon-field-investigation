@@ -27,4 +27,4 @@ Follow the [workflow brief](../handoffs/investigations/phase-0-1-research-workfl
 4. Consider comparison only if both sides supply compatible observables and independently motivated assumptions. Record any choices of units, encoding, scale and degrees of freedom. Stop if essential terms are undefined or a comparison depends on arbitrary choices.
 5. Any empirical study would require a separate approved protocol, explicit nulls, controls, held-out evaluation, uncertainty and multiple-comparison handling. Treat physical mechanisms as separate questions requiring relevant experimental evidence.
 
-R-006 is complete. [R-007](../handoffs/investigations/phase-1a-coefficients.md) examines coefficient specificity under D09. Later comparisons remain deferred.
+R-006 and R-007 are complete. [R-008](../handoffs/investigations/phase-1a-convergence.md) examines convergence and termwise differentiation under D10. Synchronization and later comparisons remain deferred.
