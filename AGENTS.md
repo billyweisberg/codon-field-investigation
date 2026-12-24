@@ -1,6 +1,6 @@
 # Working agreement
 
-[D08](research/DECISION_LOG.md) authorizes the [Phase 1A mathematical audit](handoffs/investigations/phase-1a-origin.md). Limit current work to the finite origin argument and its independent review. Preserve the source. No upstream execution, simulations or physical model construction.
+[D09](research/DECISION_LOG.md) authorizes the [coefficient audit](handoffs/investigations/phase-1a-coefficients.md). Preserve the first derivation before consulting prior analyses. No upstream execution, simulations or physical model construction.
 
 Read [state](PROJECT_STATE.md) and follow the [session protocol](docs/SESSION_PROTOCOL.md) before acting and before transfer. Verify live Git and PR state. Follow the linked brief, preserve unrelated changes and update state and [tracker](TRACKER.md) in the work PR. The owner decides scope and external communication. Codex leaves the PR open for ChatGPT to [review](docs/REVIEW_CHECKLIST.md).
 

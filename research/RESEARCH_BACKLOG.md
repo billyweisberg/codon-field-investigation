@@ -32,3 +32,15 @@ After the first reviewed Friday report, try drafting one short post or a thread 
 - If published, record the public URL against the covered report and link any later correction. Track publication separately from weekly report coverage.
 
 Revisit after a reader can identify the evidence and its limits from a sample draft. Consider the format for the proposed research pack only after a trial.
+
+## FUT-010 · Test Planck scaling against independently defined quantities
+
+Deferred after initial source triage on 2026-12-24. Does one rule predict independently identified observables more accurately than alternative geometric sequences with the same freedom to select exponents? Separate the motivation for a ratio from the choice of scale, index and target.
+
+- [W4, §5, (16)–(18)](https://www.fractalfield.com/mathematicsoffusion/mathematicsoffusion.pdf#page=15) discusses atomic mean radii. [Winter's web comparison](https://fractalfield.com/conjugategravity/) invokes [Heyrovska's molecular bond partition](https://arxiv.org/abs/0902.1184). Record definitions before comparing. Do not count subdivisions derived with the same ratio as independent observations.
+- [Optical wavelengths](https://fractalfield.com/fractalphotosynthesis/) require a defined organism, illumination, measurement and uncertainty. Distinguish pigment absorption, photosynthetic response and exclusivity. Check [green-light evidence](https://pubmed.ncbi.nlm.nih.gov/19246458/).
+- [Schumann modes](https://fractalfield.com/physics/) require a source for the index assignment, time-to-frequency convention, mode number, bandwidth and measurement period. Leave missing assignments unresolved.
+
+Before formal tests, archive source revisions and freeze the scale constants, exponents, unit conversions, tolerances, targets, alternatives and treatment of misses. Distinguish historical fits from held-out predictions. Compare against controls with the same search allowances.
+
+For the separate critical-reading pass, [Novella](https://theness.com/neurologicablog/another-theory-of-everything-oh-my/) and [Brown](https://www.alkemix.art/p/the-radius-of-error) provide commentary. Check each specific objection against primary material. Neither essay establishes the result of our finite calculation. No execution or publication is authorized by this entry.

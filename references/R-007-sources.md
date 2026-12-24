@@ -1,0 +1,14 @@
+# R-007 · Sources for the second pass
+
+The [Phase 0 manifest](SOURCE_MANIFEST.md) and [inventory](files.tsv) still identify W1, W2 and W4. These four additional files are separate from that 219-entry inventory. Retrieved over HTTPS on 2026-12-24 after the [independent commit](https://github.com/billyweisberg/codon-field-investigation/commit/17104fe7b105934d3ba674a31b936f0addbac8aacac15c5835396a6d4a5078a9). Times use HTTP Date in UTC. Keep the bodies in ignored `references/local/r007/`. HTML lines count from 1 in the saved response, without linked assets.
+
+| ID and origin | Version and rights | UTC and file | Bytes and SHA-256 |
+| --- | --- | --- | --- |
+| [N1 · Steven Novella, Another Theory of Everything – Oh My!](https://theness.com/neurologicablog/another-theory-of-everything-oh-my/) | NeuroLogica Blog, published and modified 2019-03-11 per article metadata, lines 273–280. All rights reserved, line 863. | 21:00:40 `N1.html` | 103935 `ab0f80e69509c18837d0bfc2f458d29e5a4fc316ce1f43e3d168478f5ced7d5a` |
+| [B1 · Thomas Joseph Brown, The Radius of Error](https://www.alkemix.art/p/the-radius-of-error) | Published and modified 2025-10-12, line 221. Site credits Thomas J Brown. No general reuse license identified. | 21:00:40 `B1.html` | 380196 `d081e15fbe9d152a04efa4860b52dd0eae43ce35cabf5fe62fbc1d2042146495` |
+| [K1 · Mark A. Kramer, Golden rhythms as a theoretical framework for cross-frequency organization](https://nbdt.scholasticahq.com/article/38960-golden-rhythms-as-a-theoretical-framework-for-cross-frequency-organization) | Article landing page, published 2022-10-20, modified 2023-10-04 per metadata, lines 64–66 and 195. Article marked CC BY 4.0. Metadata only. | 21:00:46 `K1.html` | 139487 `9d32556ac595b4358cf4319778a74c4f28769062d76c3cc70bd7e855195aad81` |
+| [K3 · Kramer, PDF](https://arxiv.org/pdf/2111.09953) | [arXiv:2111.09953v6](https://arxiv.org/abs/2111.09953v6), 2022-10-14 on sheet 1, 23 sheets. [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). | 21:01:13 `K3.pdf` | 4055152 `8fe7ba349d00dfed1f3321909323d9932553aaee9fe7ae8106a1bf9fb105cec3` |
+
+Both journal PDF routes returned empty bodies and the PMC page (attempt K2) returned a browser check. None was used as article text. The [comparison](../investigations/R-007/reconciliation.md) uses rendered K3 p. 8. Identity with a journal PDF is unverified. Web searches for the authors, coefficient rule, golden-ratio interference and additive frequency triplets served as discovery only. This was a targeted reading, with the two critiques identified in [FUT-010](../research/RESEARCH_BACKLOG.md). It cannot establish the absence of other arguments.
+
+To check the supplement locally, run `wc -c references/local/r007/*` and `shasum -a 256 references/local/r007/*` and compare each file above. A fresh clone lacks these copies.
