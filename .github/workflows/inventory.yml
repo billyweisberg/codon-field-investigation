@@ -1,0 +1,25 @@
+name: Inventory
+on:
+  pull_request:
+    branches: [main]
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  inventory:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - name: Check out the exact event commit in this public SHA-256 repository
+        run: |
+          git init --object-format=sha256
+          git fetch --no-tags --depth=1 "$GITHUB_SERVER_URL/$GITHUB_REPOSITORY.git" "$GITHUB_REF"
+          test "$(git rev-parse FETCH_HEAD)" = "$GITHUB_SHA"
+          git checkout --detach FETCH_HEAD
+      - name: Test the committed inventory without external snapshots
+        run: |
+          python3 --version
+          python3 -m unittest discover -s tests -v
