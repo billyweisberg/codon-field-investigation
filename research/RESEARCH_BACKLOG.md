@@ -13,6 +13,9 @@ These questions are deferred. The [research plan](RESEARCH_PLAN.md) defines the 
 | FUT-005 | Information-theoretic free energy | Which probability model and objective would justify a variational free energy interpretation? | Define the observations, latent variables and reference distribution. Any link to thermodynamic free energy or Winter’s proposed negentropy needs a separate derivation. |
 | FUT-006 | Fractal and multiscale organization | Can the available range of scales distinguish scale invariance from a few characteristic lengths? | Define the scale range and competing explanations before inspecting peaks. Record whether any proposed ratio was predicted or chosen after viewing the data. |
 | FUT-007 | Active Inference | What would action selection explain beyond passive sequence prediction? | Identify an agent, observations, possible actions, preferences and feedback. Without evidence for an action loop, keep the comparison limited to inference. |
+| FUT-008 | Reusable research workflow | Which practices could become an optional research pack for `ai-workflow`? | After a real session transfer and a complete Friday cycle, check whether the recipient recovered scope and evidence unaided and the draft accounted for every merge without duplication. Record friction before proposing extraction. |
+
+Potentially reusable parts of FUT-008 include evidence classes, negative results, review boundaries, restart prompts and commit-based coverage. Keep source IDs, pins, rights, replay gaps, work history and owner decisions here. No pack is authorized.
 
 ## Maintaining this backlog
 

@@ -1,6 +1,6 @@
 # Decision log
 
-All entries dated 2026-12-24 UTC. Append later decisions with their rationale and any superseded ID.
+D01–D06 are dated 2026-12-24 UTC. Append later decisions with their rationale and any superseded ID.
 
 | ID | Decision | Basis and consequence |
 |---|---|---|
@@ -10,3 +10,9 @@ All entries dated 2026-12-24 UTC. Append later decisions with their rationale an
 | D04 | Preserve the cache as received. | Missing salmon input, absent accession manifest and an extra viral control are observations. Do not substitute records, create an upstream manifest or silently change a cohort. |
 | D05 | Use only standard-library Python for project checks. | Upstream packages are unpinned. No need to install or execute them for inventory. The PDF inspection tools were external to the project environment. |
 | D06 | Stop at human review. | Neither scientific reproduction nor model development is authorized by Phase 0. No inference from shared language or apparent geometry. |
+
+## D07 · 2026-12-24 UTC · Phase 0 review and Phase 0.1 scope
+
+The owner commissioned the lead’s [workflow brief](../handoffs/investigations/phase-0-1-research-workflow.md) after the [inventory](https://github.com/billyweisberg/codon-field-investigation/pull/1) and [backlog](https://github.com/billyweisberg/codon-field-investigation/pull/2) merged. This closes the inventory review in D06 for workflow purposes only. Preserve the [original report](../reports/PHASE_00_INITIALIZATION.md) and D01–D06. The missing Paper III input and accession manifest still limit replay. No scientific claim has been independently validated.
+
+Phase 0.1 permits continuity records, review and reporting procedures and offline checks. Stop at an open PR for independent lead review. Phase 1A and all scientific work remain proposals requiring a separate owner decision.
