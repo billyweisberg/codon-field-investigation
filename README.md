@@ -2,7 +2,7 @@
 
 Independent inventory of work by Donovan, Jones and Winter and by Logvinovich and Perez. The existence of a relationship is an open question.
 
-**Phase 0.1 covers workflow and session continuity only.** Phase 0 inventory review is recorded in [D07](research/DECISION_LOG.md). No scientific claim has been independently validated. Phase 1A is proposed only.
+**Phase 1A is underway.** The [finite wave audit](investigations/R-006/origin.md) is preliminary and awaits independent review.
 
 Start with [project state](PROJECT_STATE.md), the [working agreement](AGENTS.md) and the [session protocol](docs/SESSION_PROTOCOL.md). Check live PRs before following the [tracker](TRACKER.md). The [operating model](docs/OPERATING_MODEL.md) explains who reviews and who can authorize new work.
 
