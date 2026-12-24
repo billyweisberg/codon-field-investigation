@@ -42,3 +42,15 @@ Local tests of W-03 motivated by W4 printed pp. 2–4. Compare literal weights, 
 ## A-006 · R-007 · Additive frequencies · 2026-12-24
 
 Local alternative motivated by [W-04 and K-01](CLAIM_REGISTER.md). Require three successive positive frequencies in geometric progression to obey an unweighted sum in the same units. To recover the printed relative amplitudes also identify the whole polynomial with the normalized frequency residual up to positive scale. [Pass 2](../investigations/R-007/reconciliation.md) shows what each premise buys. Sharing one root is weaker. Neither added premise is established for W4 by [F-002](FINDINGS.md).
+
+## A-007 · R-008 · Fields and phases · 2026-12-24
+
+Local test of [W-05](CLAIM_REGISTER.md) at zero position under A-002, using [W4](../references/SOURCE_MANIFEST.md) printed pp. 2–5. Hold the base angular frequency positive and each row of amplitudes fixed in common units while varying the positive dimensionless ratio at fixed time. Compare the complex exponential with $B_n=-i$ in (8), its real component with $B_n=0$, and the unresolved general case. The stated indexed phase gives alternating signs for finite sine coefficients. A shared time is not assumed. Ratio-dependent amplitudes add derivative terms. [F-003](FINDINGS.md) is conditional on the choice of field.
+
+## A-008 · R-008 · Meaning of the endpoint · 2026-12-24
+
+Local readings of §3.1, W4 p. 3. [Pass 1 §2](../investigations/R-008/independent-review.md) defines S as the ordinary negative interior continued indefinitely and T as complete rows through index $N\ge4$ with final pair $0,1/N$. Hold ratio and time fixed before taking the cutoff limit. U, V and general endpoint perturbations test the sensitivity to the penultimate limit, changed second weight and decay rate. [F-003](FINDINGS.md) supports a conditional identity for T. The author's intended limiting procedure remains open.
+
+## A-009 · R-008 · Alternative constraint · 2026-12-24
+
+Extend A-006 locally by adding equally weighted residuals of consecutive frequency triplets in base-frequency units before taking any limit. This reproduces T's polynomial. Dividing by a positive geometric sum is an additional normalization of the constraint, independent of the coefficient norm in [W-03](CLAIM_REGISTER.md). [Pass 2 E06](../investigations/R-008/reconciliation.md) tests this reading and A-003's finite slope. No evidence here identifies either objective with an infinite interference maximum.
