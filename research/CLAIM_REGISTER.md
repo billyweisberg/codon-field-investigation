@@ -4,7 +4,7 @@ Entries distinguish author statements from local observations. Locators refer to
 
 | ID | Source and locator | Claim or observation | Evidence class and status |
 |---|---|---|---|
-| W-01 | W4 PDF pp. 6–9, `3 and following discussion | The authors describe wave compressions in relation to a free-particle equation and constructive interference. | Proposed mathematical construction. Assumptions and derivation unreviewed. |
+| W-01 | W4 PDF pp. 6–9, §3 and following discussion. Finite argument on PDF pp. 5–6, printed pp. 2–3, (4)–(7). | The authors describe wave compressions in relation to a free-particle equation and present (7) as evidence that the golden ratio maximizes constructive interference at the origin. | Proposed mathematical construction. [F-001](FINDINGS.md) addresses only the finite origin argument, pending lead review. |
 | W-02 | W4 PDF p. 2, abstract | The authors propose a physical role for compression and acceleration in phase conjugation. | Physical hypothesis. No mechanism assessed here. |
 | L-01 | L1 PDF p. 1, abstract, L0 README trilogy overview | The authors report conditional sequence structure against several null models and discuss a characteristic length. | Reported computational observation and interpretation. No replication. |
 | L-02 | L2 PDF p. 1, abstract, L0 README Part I `1 | Under a chosen codon encoding the authors describe reverse complementation as a fixed-point-free isometry. | Mathematical proposition. Proof unreviewed. |

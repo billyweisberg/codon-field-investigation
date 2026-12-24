@@ -16,3 +16,7 @@ D01–D06 are dated 2026-12-24 UTC. Append later decisions with their rationale 
 The owner commissioned the lead’s [workflow brief](../handoffs/investigations/phase-0-1-research-workflow.md) after the [inventory](https://github.com/billyweisberg/codon-field-investigation/pull/1) and [backlog](https://github.com/billyweisberg/codon-field-investigation/pull/2) merged. This closes the inventory review in D06 for workflow purposes only. Preserve the [original report](../reports/PHASE_00_INITIALIZATION.md) and D01–D06. The missing Paper III input and accession manifest still limit replay. No scientific claim has been independently validated.
 
 Phase 0.1 permits continuity records, review and reporting procedures and offline checks. Stop at an open PR for independent lead review. Phase 1A and all scientific work remain proposals requiring a separate owner decision.
+
+## D08 · 2026-12-24 UTC · Begin Phase 1A
+
+The owner directed the lead to merge [#3](https://github.com/billyweisberg/codon-field-investigation/pull/3) and [#4](https://github.com/billyweisberg/codon-field-investigation/pull/4) and begin Phase 1A. Both merged and passed CI on main. This advances D07 to a page-level mathematical audit. Start with [R-006](../handoffs/investigations/phase-1a-origin.md) because the finite claim can be checked without assumptions about convergence. No outreach, public posting or genomic analysis.

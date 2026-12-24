@@ -1,6 +1,6 @@
 # Research plan
 
-**Phase 0 inventory reviewed. Phase 0.1 is limited to workflow and session continuity.** See [D07](DECISION_LOG.md), [current state](../PROJECT_STATE.md) and [work tracker](../TRACKER.md).
+**Phase 1A active.** [D08](DECISION_LOG.md) authorizes a page-level mathematical audit.
 
 The project asks whether the two programmes have any precise mathematical or empirical relationship. Neither programme's correctness is a starting premise. A conclusion that the proposed comparison is undefined or unsupported is useful.
 
@@ -27,4 +27,4 @@ Follow the [workflow brief](../handoffs/investigations/phase-0-1-research-workfl
 4. Consider comparison only if both sides supply compatible observables and independently motivated assumptions. Record any choices of units, encoding, scale and degrees of freedom. Stop if essential terms are undefined or a comparison depends on arbitrary choices.
 5. Any empirical study would require a separate approved protocol, explicit nulls, controls, held-out evaluation, uncertainty and multiple-comparison handling. Treat physical mechanisms as separate questions requiring relevant experimental evidence.
 
-Phase 1A would be a page-level audit of Winter’s mathematics. It remains a proposal. No scientific audit has begun.
+Start with [R-006](../handoffs/investigations/phase-1a-origin.md) on the finite origin argument. Later comparisons remain deferred.

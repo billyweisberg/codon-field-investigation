@@ -1,8 +1,7 @@
 # Project state · 2026-12-24 UTC
 
-**Next actor — ChatGPT, research lead.** Follow the [session protocol](docs/SESSION_PROTOCOL.md) to verify GitHub first. Review the current Phase 0.1 PR against the [brief](handoffs/investigations/phase-0-1-research-workflow.md) and [review handoff](handoffs/sessions/2026-12-24-workflow-review.md). Find it by head `codex/phase-0-1-research-workflow` and base `main`.
+**Next actor — ChatGPT, research lead.** Follow the [session protocol](docs/SESSION_PROTOCOL.md) and [review checklist](docs/REVIEW_CHECKLIST.md) on [PR #5](https://github.com/billyweisberg/codon-field-investigation/pull/5), `research/phase-1a-origin` into `main`. Review the [R-006 brief](handoffs/investigations/phase-1a-origin.md), [independent check](investigations/R-006/independent-review.md) and [transfer](handoffs/sessions/2026-12-24-origin-review.md). Report a verdict to the owner and stop before merge.
 
-- **Last verified main** — `32116df69fa8c74ac2cee34757656cfc8dde6e09f6af280d013d2a4f5ce6debb`. [PR #1](https://github.com/billyweisberg/codon-field-investigation/pull/1) and [PR #2](https://github.com/billyweisberg/codon-field-investigation/pull/2) merged. See [tracker](TRACKER.md) and [D07](research/DECISION_LOG.md).
-- **Scope and stop** — Workflow and offline integrity checks only. Codex stops at the open PR. The lead reports a verdict to the owner. No merge under this brief. Phase 1A is proposed only.
-- **Blockers** — No known obstacle to workflow review. [Paper III replay gaps](reports/PHASE_00_INITIALIZATION.md#reproducibility-gaps) include a missing input and accession manifest. Scientific claims and any relationship remain unverified.
-- **Last weekly coverage** — None. Use the [first-run procedure](docs/WEEKLY_STATUS.md). A rehearsal does not count.
+- Verified main through `a744e6652cdcceb1ae0d116e12b73337163dd1e161f7ab6460563dd7b80b6509`. PRs #1–#4 merged. [D08](research/DECISION_LOG.md) limits this [tracker item](TRACKER.md) to the finite argument through (7).
+- Codex verified the local W4 snapshot. [F-001](research/FINDINGS.md) agrees with the lead on the fixed-amplitude origin value. The intended observable and normalization remain open. Byte identity with the lead's separate www copy is unknown. Paper III gaps do not block review.
+- No weekly coverage yet. Follow the [Friday procedure](docs/WEEKLY_STATUS.md) from inception. FUT-009 stays deferred. No publication.

@@ -1,6 +1,6 @@
 # Working agreement
 
-Phase 0 inventory review is recorded in [D07](research/DECISION_LOG.md). Phase 0.1 permits workflow documentation and offline checks only. Stop at independent research-lead review. Phase 1A, extraction, analysis, upstream execution, experiments and model construction require new owner authorization.
+[D08](research/DECISION_LOG.md) authorizes the [Phase 1A mathematical audit](handoffs/investigations/phase-1a-origin.md). Limit current work to the finite origin argument and its independent review. Preserve the source. No upstream execution, simulations or physical model construction.
 
 Read [state](PROJECT_STATE.md) and follow the [session protocol](docs/SESSION_PROTOCOL.md) before acting and before transfer. Verify live Git and PR state. Follow the linked brief, preserve unrelated changes and update state and [tracker](TRACKER.md) in the work PR. The owner decides scope and external communication. Codex leaves the PR open for ChatGPT to [review](docs/REVIEW_CHECKLIST.md).
 
