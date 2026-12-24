@@ -1,0 +1,9 @@
+[project]
+name = "codon-field-investigation"
+version = "0.0.0"
+description = "Independent source inventory for codon and wave research"
+requires-python = ">=3.11"
+dependencies = []
+
+[tool.uv]
+package = false
