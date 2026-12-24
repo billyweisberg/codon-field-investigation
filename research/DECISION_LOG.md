@@ -20,3 +20,7 @@ Phase 0.1 permits continuity records, review and reporting procedures and offlin
 ## D08 · 2026-12-24 UTC · Begin Phase 1A
 
 The owner directed the lead to merge [#3](https://github.com/billyweisberg/codon-field-investigation/pull/3) and [#4](https://github.com/billyweisberg/codon-field-investigation/pull/4) and begin Phase 1A. Both merged and passed CI on main. This advances D07 to a page-level mathematical audit. Start with [R-006](../handoffs/investigations/phase-1a-origin.md) because the finite claim can be checked without assumptions about convergence. No outreach, public posting or genomic analysis.
+
+## D09 · 2026-12-24 UTC · Review accepted and R-007 opened
+
+The owner directed the lead to merge [PR #5](https://github.com/billyweisberg/codon-field-investigation/pull/5) and proceed with [coefficient specificity](../handoffs/investigations/phase-1a-coefficients.md). Preserve a primary-source calculation before comparison with prior work. A separate literature scan may identify questions, without setting the expected answer. Wider scaling claims are deferred.
