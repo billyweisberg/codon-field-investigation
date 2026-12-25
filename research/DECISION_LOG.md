@@ -28,3 +28,7 @@ The owner directed the lead to merge [PR #5](https://github.com/billyweisberg/co
 ## D10 · 2026-12-24 UTC · Accept R-007 and open R-008
 
 The owner directed the lead to merge [PR #6](https://github.com/billyweisberg/codon-field-investigation/pull/6) and proceed with [R-008](../handoffs/investigations/phase-1a-convergence.md). Finish the mathematical assessment of the infinite extension before assuming a limiting equation exists in a later synchronization study. Preserve an independent first pass and a separate reconciliation. No broader work is authorized.
+
+## D11 · 2026-12-25 UTC · Accept R-008 and open R-009
+
+The owner directed the lead to merge [PR #7](https://github.com/billyweisberg/codon-field-investigation/pull/7) and proceed with [R-009](../handoffs/investigations/phase-1a-synchronization.md). Test the stated timing rule at a common event. Distinguish exact conditions from approximations and any additional hypotheses. Continue the two-pass process. No broader investigation is authorized.
