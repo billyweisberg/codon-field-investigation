@@ -2,7 +2,7 @@
 
 Independent inventory of work by Donovan, Jones and Winter and by Logvinovich and Perez. The existence of a relationship is an open question.
 
-**Phase 1A is underway.** The [convergence audit](investigations/R-008/reconciliation.md) is complete. The [common-time investigation](handoffs/investigations/phase-1a-synchronization.md) is next.
+**Phase 1A is underway.** The [convergence audit](investigations/R-008/reconciliation.md) is complete. The [common-time investigation](investigations/R-009/reconciliation.md) awaits independent review. Start with the correction to the indexed example.
 
 Start with [project state](PROJECT_STATE.md), the [working agreement](AGENTS.md) and the [session protocol](docs/SESSION_PROTOCOL.md). Check live PRs before following the [tracker](TRACKER.md). The [operating model](docs/OPERATING_MODEL.md) explains who reviews and who can authorize new work.
 
