@@ -2,7 +2,7 @@
 
 Independent inventory of work by Donovan, Jones and Winter and by Logvinovich and Perez. The existence of a relationship is an open question.
 
-**Phase 1A is underway.** The [finite origin review](investigations/R-006/independent-review.md) is complete. The [coefficient audit](investigations/R-007/reconciliation.md) awaits independent review.
+**Phase 1A is underway.** The [coefficient audit](investigations/R-007/reconciliation.md) is complete. The [infinite series audit](investigations/R-008/reconciliation.md) awaits [independent review](handoffs/sessions/2026-12-24-convergence-review.md).
 
 Start with [project state](PROJECT_STATE.md), the [working agreement](AGENTS.md) and the [session protocol](docs/SESSION_PROTOCOL.md). Check live PRs before following the [tracker](TRACKER.md). The [operating model](docs/OPERATING_MODEL.md) explains who reviews and who can authorize new work.
 

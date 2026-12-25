@@ -24,3 +24,7 @@ The owner directed the lead to merge [#3](https://github.com/billyweisberg/codon
 ## D09 · 2026-12-24 UTC · Review accepted and R-007 opened
 
 The owner directed the lead to merge [PR #5](https://github.com/billyweisberg/codon-field-investigation/pull/5) and proceed with [coefficient specificity](../handoffs/investigations/phase-1a-coefficients.md). Preserve a primary-source calculation before comparison with prior work. A separate literature scan may identify questions, without setting the expected answer. Wider scaling claims are deferred.
+
+## D10 · 2026-12-24 UTC · Accept R-007 and open R-008
+
+The owner directed the lead to merge [PR #6](https://github.com/billyweisberg/codon-field-investigation/pull/6) and proceed with [R-008](../handoffs/investigations/phase-1a-convergence.md). Finish the mathematical assessment of the infinite extension before assuming a limiting equation exists in a later synchronization study. Preserve an independent first pass and a separate reconciliation. No broader work is authorized.

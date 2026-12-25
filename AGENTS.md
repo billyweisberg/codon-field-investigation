@@ -1,6 +1,6 @@
 # Working agreement
 
-[D09](research/DECISION_LOG.md) authorizes the [coefficient audit](handoffs/investigations/phase-1a-coefficients.md). Preserve the first derivation before consulting prior analyses. No upstream execution, simulations or physical model construction.
+[D10](research/DECISION_LOG.md) authorizes the [convergence audit](handoffs/investigations/phase-1a-convergence.md). Commit the primary-source analysis before reading earlier derivations or commentary. No upstream execution, simulations or physical model construction.
 
 Read [state](PROJECT_STATE.md) and follow the [session protocol](docs/SESSION_PROTOCOL.md) before acting and before transfer. Verify live Git and PR state. Follow the linked brief, preserve unrelated changes and update state and [tracker](TRACKER.md) in the work PR. The owner decides scope and external communication. Codex leaves the PR open for ChatGPT to [review](docs/REVIEW_CHECKLIST.md).
 
