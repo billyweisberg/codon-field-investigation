@@ -54,3 +54,15 @@ Local readings of §3.1, W4 p. 3. [Pass 1 §2](../investigations/R-008/independe
 ## A-009 · R-008 · Alternative constraint · 2026-12-24
 
 Extend A-006 locally by adding equally weighted residuals of consecutive frequency triplets in base-frequency units before taking any limit. This reproduces T's polynomial. Dividing by a positive geometric sum is an additional normalization of the constraint, independent of the coefficient norm in [W-03](CLAIM_REGISTER.md). [Pass 2 E06](../investigations/R-008/reconciliation.md) tests this reading and A-003's finite slope. No evidence here identifies either objective with an infinite interference maximum.
+
+## A-010 · R-009 · Event and clock · 2026-12-25 UTC
+
+Local test of [W-05 and W-06](CLAIM_REGISTER.md) from W4 printed pp. 2–4, (4)–(9). At zero position all active modes share one time in seconds and a fixed positive base angular frequency in rad/s. The positive trial ratio is dimensionless. [Pass 1](../investigations/R-009/independent-review.md) uses $u=\omega_o t/(2\pi)$ in base cycles. Zero time is separate. A literal all-index requirement includes 0, a ratio-weighted test drops it and the field keeps it iff $C\ne0$. Independent samples at different times do not test this premise. Conditional for [F-004](FINDINGS.md), subject to A-002's domain caveat.
+
+## A-011 · R-009 · Signed finite observables · 2026-12-25 UTC
+
+Local alternatives under A-001 and A-007. Hold finite amplitudes fixed in common field units. Use the real projection or magnitude of the (4) sum, with squared magnitude in squared units. A positive real $C$ gives signs $+,-,-,+$ for (5). Its phase is unspecified by W4. Changing or omitting it changes the target. A global rotation preserves modulus but can change the projection. [E08](../investigations/R-009/reconciliation.md) treats the different §3.1 weights under A-008 separately. Conditional mathematics only. The intended observable and norm remain unresolved.
+
+## A-012 · R-009 · Approximate synchronization · 2026-12-25 UTC
+
+Local analytic benchmark for [F-004](FINDINGS.md). Test modes 1–3 with and without 0, maximum circular distance at most $\pi/16$ rad in $1\le u\le64$, comparing $\phi,3/2,2,\sqrt2$ with the same base frequency and upper frequency cap. Distinguish full return, indexed residues and sign compensation. The occupied spans differ. This is a feasibility criterion with no experimental calibration or claim to equal bandwidth. [Pass 2](../investigations/R-009/reconciliation.md) corrects one witness under the same settings. Changing the phase pattern, window, mode set or tolerance can change feasibility. Arbitrarily late recurrence and uniform bounds require separate proofs.
