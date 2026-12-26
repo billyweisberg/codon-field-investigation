@@ -18,3 +18,7 @@ Inspected the local `ai-workflow` checkout read-only at `2ccd5d2af9bf1c1d8c486f4
 Under `workflow/layers/core/files/` the references were `docs/OPERATING_MODEL.md`, `docs/PROJECT_STATE.md`, `docs/TRACKER.md`, `docs/REVIEW_CHECKLIST.md`, the `architect-session-handoff.md`, `builder-handoff.md` and `researcher-handoff.md` templates in `docs/_templates/`, `.github/pull_request_template.md` and `scripts/check-links.py`. Friday reporting drew on `workflow/layers/packs/status/files/docs/7_operate/status/README.md`.
 
 Keep independent review and small handoffs. Combine implementation and evidence requirements in one brief. Check live PRs instead of granting standing merge authority for bookkeeping. Draft evidence-linked updates without an external tracker. The link test uses existing discovery. There is no scaffolder, sync step or runtime dependency on the reference checkout.
+
+## Communicating findings
+
+The lead prepares separate public copy in private using the [writing rules](PUBLIC_WRITING.md). The lead checks language and scientific accuracy separately. The owner decides whether to publish the exact reviewed version. See the [private checklist](templates/public-review.md).

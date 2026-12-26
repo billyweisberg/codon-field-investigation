@@ -1,6 +1,8 @@
 # Working agreement
 
-[D11](research/DECISION_LOG.md) authorizes the [synchronization audit](handoffs/investigations/phase-1a-synchronization.md). Commit the primary-source analysis before reading earlier derivations or commentary. No upstream execution, simulations or physical model construction.
+R-009 closed in [PR #8](https://github.com/billyweisberg/codon-field-investigation/pull/8). Check live decisions before starting another investigation. No upstream execution, simulations or physical model construction.
+
+Apply the [public writing rules](docs/PUBLIC_WRITING.md) before drafting for an outside audience. Keep X drafts private. Run the local scan and complete the [review checklist](docs/templates/public-review.md). Publication requires explicit owner approval of the exact version.
 
 Read [state](PROJECT_STATE.md) and follow the [session protocol](docs/SESSION_PROTOCOL.md) before acting and before transfer. Verify live Git and PR state. Follow the linked brief, preserve unrelated changes and update state and [tracker](TRACKER.md) in the work PR. The owner decides scope and external communication. Codex leaves the PR open for ChatGPT to [review](docs/REVIEW_CHECKLIST.md).
 

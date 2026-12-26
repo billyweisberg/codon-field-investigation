@@ -23,7 +23,7 @@ Use the next unused FUT number for each new question. Keep IDs stable. When a qu
 
 ## FUT-009 · Friday research updates on X
 
-**Deferred.** Could a reader follow the investigation from the project owner's X account, check the evidence and tell what remains uncertain?
+**Writing rules adopted. Publication deferred.** Follow the [public writing rules](../docs/PUBLIC_WRITING.md) before drafting. Could a reader follow the investigation from the project owner's X account, check the evidence and tell what remains uncertain?
 
 After the first reviewed Friday report, try drafting one short post or a thread in private. Start with a question a reader can understand. Describe one thing we checked, what we learned, what remains open and the next question. Link to a specific public revision of the supporting evidence. If the week only covered setup, say so or skip the post.
 
