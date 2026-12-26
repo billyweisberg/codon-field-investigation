@@ -9,3 +9,4 @@ The research lead reviews the current PR against its brief. Use the [session pro
 - [ ] Confirm every expected CI job finished on this revision. For a PR merge build, verify its head parent. Recheck after any push. Software success alone establishes no scientific claim.
 - [ ] Follow the restart instructions, verify evidence links and compare state, tracker and any weekly coverage to live merges. Check the [working agreement](../AGENTS.md) still holds.
 - [ ] Give a verdict with evidence, unresolved questions, limitations and next owner. Return discrepancies for correction. Stop at the brief’s boundary and leave scope changes to the owner.
+- [ ] For public communication, follow the [writing rules](PUBLIC_WRITING.md) and complete the [private checklist](templates/public-review.md). Check the exact wording against the evidence after editing. Keep draft material out of this repository.

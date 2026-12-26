@@ -4,6 +4,7 @@ IDs stay fixed. Owner means the person or role responsible for the next action. 
 
 | ID | Work | State | Owner | Acceptance criteria | Evidence |
 |---|---|---|---|---|---|
+| W-002 | Public writing workflow | Adopted | Research lead | Apply before preparing the first X thread and future public updates. | [Rules](docs/PUBLIC_WRITING.md), [private review](docs/templates/public-review.md) |
 | R-001 | Phase 0 inventory | Complete | Research lead | Record source identities, offline integrity and unresolved replay gaps. Stop for review. | [PR #1](https://github.com/billyweisberg/codon-field-investigation/pull/1), [report](reports/PHASE_00_INITIALIZATION.md), [D07](research/DECISION_LOG.md) |
 | R-002 | Deferred research questions | Complete | Research lead | Preserve seven ideas with conditions for pursuing each. | [PR #2](https://github.com/billyweisberg/codon-field-investigation/pull/2), [backlog](research/RESEARCH_BACKLOG.md) |
 | R-003 | Phase 0.1 workflow | Complete | Research lead | Verify restart from tracked files, Friday rehearsal, offline checks and current PR CI. Review scope and diff. | [Brief](handoffs/investigations/phase-0-1-research-workflow.md), [transfer](handoffs/sessions/2026-12-24-workflow-review.md) |
