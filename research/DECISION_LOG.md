@@ -32,3 +32,7 @@ The owner directed the lead to merge [PR #6](https://github.com/billyweisberg/co
 ## D11 · 2026-12-25 UTC · Accept R-008 and open R-009
 
 The owner directed the lead to merge [PR #7](https://github.com/billyweisberg/codon-field-investigation/pull/7) and proceed with [R-009](../handoffs/investigations/phase-1a-synchronization.md). Test the stated timing rule at a common event. Distinguish exact conditions from approximations and any additional hypotheses. Continue the two-pass process. No broader investigation is authorized.
+
+## D12 · 2026-12-26 UTC · Accept R-009 and draft the first Friday report
+
+The owner accepted the lead recommendation. [PR #8](https://github.com/billyweisberg/codon-field-investigation/pull/8) merged at [8c068f8a4285c2fc3b28db978b94eb71a759799c77d4ddefa35bf0a68a2dbfc5](https://github.com/billyweisberg/codon-field-investigation/commit/8c068f8a4285c2fc3b28db978b94eb71a759799c77d4ddefa35bf0a68a2dbfc5). Preserve the corrected example in [F-004](FINDINGS.md). Submit the [first report](../reports/weekly/2026-12-26.md) for owner review with this merge as the inclusive cutoff. Further investigation, including equation (10), requires a scope decision. FUT-011 is a deferred question. No public post authorized.

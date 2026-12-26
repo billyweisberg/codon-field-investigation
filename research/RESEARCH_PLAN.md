@@ -27,4 +27,4 @@ Follow the [workflow brief](../handoffs/investigations/phase-0-1-research-workfl
 4. Consider comparison only if both sides supply compatible observables and independently motivated assumptions. Record any choices of units, encoding, scale and degrees of freedom. Stop if essential terms are undefined or a comparison depends on arbitrary choices.
 5. Any empirical study would require a separate approved protocol, explicit nulls, controls, held-out evaluation, uncertainty and multiple-comparison handling. Treat physical mechanisms as separate questions requiring relevant experimental evidence.
 
-R-006 through R-008 are complete. [R-009](../handoffs/investigations/phase-1a-synchronization.md) examines simultaneous phase synchronization under D11. Later work remains deferred.
+R-006 through [R-009](../investigations/R-009/reconciliation.md) are complete. D12 records the first weekly draft. Later investigations remain deferred.
