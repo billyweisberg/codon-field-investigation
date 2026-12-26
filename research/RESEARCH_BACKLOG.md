@@ -44,3 +44,9 @@ Deferred after initial source triage on 2026-12-24. Does one rule predict indepe
 Before formal tests, archive source revisions and freeze the scale constants, exponents, unit conversions, tolerances, targets, alternatives and treatment of misses. Distinguish historical fits from held-out predictions. Compare against controls with the same search allowances.
 
 For the separate critical-reading pass, [Novella](https://theness.com/neurologicablog/another-theory-of-everything-oh-my/) and [Brown](https://www.alkemix.art/p/the-radius-of-error) provide commentary. Check each specific objection against primary material. Neither essay establishes the result of our finite calculation. No execution or publication is authorized by this entry.
+
+## FUT-011 · Does Pisot recurrence offer a measurable advantage?
+
+**Deferred under [D12](DECISION_LOG.md).** [R-009 E09](../investigations/R-009/reconciliation.md) supplies explicit near returns, but nearby rationals pass the same finite tests. How long must each ratio wait to meet a fixed angular tolerance as the number of modes grows?
+
+Before comparison, specify the signed or unsigned target, allowed ratios, positive lower time bound, observation budget and bandwidth convention. Include other Pisot numbers, integers, nearby rationals and non-Pisot controls. Record misses as well as hits. Separate results for fixed finite modes from uniform bounds and convergence of the weighted field. No simulation or physical interpretation authorized.
