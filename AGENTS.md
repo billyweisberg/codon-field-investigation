@@ -1,6 +1,6 @@
 # Working agreement
 
-R-009 closed in [PR #8](https://github.com/billyweisberg/codon-field-investigation/pull/8). Check live decisions before starting another investigation. No upstream execution, simulations or physical model construction.
+[D13](research/DECISION_LOG.md) authorizes [R-010](handoffs/investigations/phase-1a-spatial-phase.md). Commit the primary-source derivation alone before consulting earlier results. No upstream execution, simulations or physical model construction.
 
 Apply the [public writing rules](docs/PUBLIC_WRITING.md) before drafting for an outside audience. Keep X drafts private. Run the local scan and complete the [review checklist](docs/templates/public-review.md). Publication requires explicit owner approval of the exact version.
 

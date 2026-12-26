@@ -66,3 +66,15 @@ Local alternatives under A-001 and A-007. Hold finite amplitudes fixed in common
 ## A-012 · R-009 · Approximate synchronization · 2026-12-25 UTC
 
 Local analytic benchmark for [F-004](FINDINGS.md). Test modes 1–3 with and without 0, maximum circular distance at most $\pi/16$ rad in $1\le u\le64$, comparing $\phi,3/2,2,\sqrt2$ with the same base frequency and upper frequency cap. Distinguish full return, indexed residues and sign compensation. The occupied spans differ. This is a feasibility criterion with no experimental calibration or claim to equal bandwidth. [Pass 2](../investigations/R-009/reconciliation.md) corrects one witness under the same settings. Changing the phase pattern, window, mode set or tolerance can change feasibility. Arbitrarily late recurrence and uniform bounds require separate proofs.
+
+## A-013 · R-010 · Indexed and shared phases · 2026-12-26 UTC
+
+[W-07–08](CLAIM_REGISTER.md), W4 printed pp. 2–5, (2)–(5), after (9) and §4.1. At fixed positive dimensionless ratio and positive base angular frequency in rad/s, read (10) as a real phase on the line, with real momentum and time. Retain both printed representatives for (11). Whole turns and a single shared position and time for all active indices are separate tests. Use A-002 to distinguish free fixed momenta from a common fixed mass on (3) with (4)'s real branch. Require no division by zero momentum. [E10–E11](../investigations/R-010/reconciliation.md) show how changing the representatives or dropping a time condition changes the inference. Conditional for [F-005](FINDINGS.md).
+
+## A-014 · R-010 · Spatial peak test · 2026-12-26 UTC
+
+Local extension of A-001 and A-011. At the candidate time vary position alone on the line. Use squared modulus in squared amplitude units, with real projection checked separately in E11. Pass 1 uses modes 1 and 2. [Pass 2](../investigations/R-010/reconciliation.md) takes all of (5), choosing $C=1$ in a common amplitude unit. Use zero mass for an exact control on (4), then continuity near that value. The choices test sufficiency under [W-07](CLAIM_REGISTER.md). Other constants, masses, domains or observables can change the result. The intended objective remains open.
+
+## A-015 · R-010 · Uncertainty benchmark · 2026-12-26 UTC
+
+Local comparison for [W-08 and M-06](CLAIM_REGISTER.md). Use canonical position and momentum on the real line in one normalized Schwartz state with the usual complex inner product. Center each observable in that state and take its standard deviation in the observable's units. [E12](../investigations/R-010/reconciliation.md) gives a sufficient domain for the proof. Other domains require checking boundary and operator conditions. Instrument errors require their own protocol. No such state, identification of spreads or measurement rule is inferred from (11).
