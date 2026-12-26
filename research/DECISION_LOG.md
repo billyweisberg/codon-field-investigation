@@ -36,3 +36,9 @@ The owner directed the lead to merge [PR #7](https://github.com/billyweisberg/co
 ## D12 · 2026-12-26 UTC · Accept R-009 and draft the first Friday report
 
 The owner accepted the lead recommendation. [PR #8](https://github.com/billyweisberg/codon-field-investigation/pull/8) merged at [8c068f8a4285c2fc3b28db978b94eb71a759799c77d4ddefa35bf0a68a2dbfc5](https://github.com/billyweisberg/codon-field-investigation/commit/8c068f8a4285c2fc3b28db978b94eb71a759799c77d4ddefa35bf0a68a2dbfc5). Preserve the corrected example in [F-004](FINDINGS.md). Submit the [first report](../reports/weekly/2026-12-26.md) for owner review with this merge as the inclusive cutoff. Further investigation, including equation (10), requires a scope decision. FUT-011 is a deferred question. No public post authorized.
+
+## D13 · 2026-12-26 UTC · Record the roadmap and commission R-010
+
+The owner approved the [sequence](RESEARCH_PLAN.md). [PR #9](https://github.com/billyweisberg/codon-field-investigation/pull/9) merged at `a237310f6c69a7227399792400a4bc3a5387c969a8acfc6fa891e4f539c7fe74`. Its first report ends at `8c068f8a4285c2fc3b28db978b94eb71a759799c77d4ddefa35bf0a68a2dbfc5`. Introduce the [larger inquiry](RESEARCH_VISION.md) on X before building the curator, subject to separate approval of exact copy. Keep unpublished work private.
+
+The next authorized mathematical audit covers W4 §4.1, equations (10)–(11), in two passes. Review R-010 before issuing R-011. Pause after the R-011 synthesis to design and test the curator. No simulations, genome execution, experiments, public posting or outreach under this decision.

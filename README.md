@@ -2,7 +2,9 @@
 
 Independent inventory of work by Donovan, Jones and Winter and by Logvinovich and Perez. The existence of a relationship is an open question.
 
-**Phase 1A is underway.** The [common-time investigation](investigations/R-009/reconciliation.md) is complete. See the [first Friday draft](reports/weekly/2026-12-26.md) for findings, corrections and open questions.
+Read the [research vision](research/RESEARCH_VISION.md) and [roadmap](research/RESEARCH_PLAN.md).
+
+**Phase 1A is underway.** The [common-time investigation](investigations/R-009/reconciliation.md) is complete. See the [first Friday report](reports/weekly/2026-12-26.md) for findings, corrections and open questions.
 
 Start with [project state](PROJECT_STATE.md), the [working agreement](AGENTS.md) and the [session protocol](docs/SESSION_PROTOCOL.md). Check live PRs before following the [tracker](TRACKER.md). The [operating model](docs/OPERATING_MODEL.md) explains who reviews and who can authorize new work.
 
